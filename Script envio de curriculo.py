@@ -7,6 +7,14 @@ import win32com.client as win32
 # CONFIGURAÇÕES
 # ============================================================
 
+# =======================================================================================================
+# LEMBRANDO QUE ELE FUNCIONA APENAS COM O OUTLOOK CLASSIC, OUTLOOK NEW NÃO ACEITA INTEGRAÇÕES/AUTOMAÇÕES
+# =======================================================================================================
+
+
+#O TXT É LIDO NO SEGUINTE FORMATO "NOME DA EMPRESA;EMAIL DA EMPRESA"
+# EMPRESA X;EMAIL@EMPRESA X
+
 CAMINHO_EMPRESAS = r"C:\Users\ltp-2\Downloads\empresas.txt"
 
 CAMINHO_CURRICULO = (
@@ -18,11 +26,11 @@ ASSUNTO = "Apresentação profissional – Leonardo Torres"
 ATRASO_ENTRE_ENVIOS = 8
 
 # MODO TESTE
-# True  = cria os e-mails, mas NÃO envia
-# False = envia automaticamente
+# True  = cria os e-mails, e é enviado de forma manual, dando um espaço de 5 a 8 segundos de um e-mail para o outro, caso contrario o outlook bloqueia seu e-mail por spam
+# False = envia automaticamente (Não utilizar)
 MODO_TESTE = True
 
-
+# CORPO DO E-MAIL
 CORPO_TEMPLATE = """Olá, tudo bem?
 
 Estava pesquisando empresas de Tecnologia da Informação e RH em São José do Rio Preto e conheci (NOME DA EMPRESA). Ao conhecer um pouco mais sobre a empresa, achei interessante entrar em contato para apresentar meu perfil profissional.
